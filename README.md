@@ -1,30 +1,37 @@
-Business Sales Performance Analytics
+# Business Sales Performance Analytics
 
-Objective:
-Analyze sales data to identify revenue trends, top-selling products, high-value categories, and regional performance.
+## Objective
+Analyze e-commerce sales data to identify revenue trends, top-selling products, and regional performance.
 
-Tools Used:
+## Dataset
+Online Retail E-commerce Dataset
 
-Python
-Pandas
-Matplotlib
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
 
-Analysis Performed:
+## Analysis Performed
+- Data Cleaning
+- Revenue Trend Analysis
+- Top Selling Products
+- Country-wise Revenue Analysis
+- Regional Sales Distribution
 
-Data cleaning
-Monthly sales trend
-Product analysis
-Category analysis
-Regional analysis
+## Key Insights
+- Identified top-selling products.
+- Analyzed monthly revenue trends.
+- Found highest revenue-generating countries.
+- Generated business recommendations from the data.
 
-Key Findings:
+## Repository Structure
 
-Highest-performing region
-Best-selling products
-Most profitable category
+```
+analysis.py
+dataset.csv
+README.md
+charts/
+```
 
-Recommendations:
-
-Increase focus on top-performing regions.
-Optimize inventory for high-demand products.
-Improve sales strategies for underperforming categories.
+## Output
+The script automatically generates visualizations inside the `charts` folder.
